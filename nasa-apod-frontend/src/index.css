@@ -1,0 +1,33 @@
+/* ✔ Tailwind core import */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌟 Twinkling Stars Animation */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+.animate-twinkle {
+  animation: twinkle 3s infinite ease-in-out;
+}
+
+/* 🌌 3D Tilt Glow Effect */
+.tilt-glow::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(100,255,218,0.2), transparent 70%);
+  transform: rotate(30deg);
+  pointer-events: none;
+  transition: opacity 0.3s;
+  opacity: 0;
+}
+
+.tilt-glow:hover::after {
+  opacity: 1;
+}
